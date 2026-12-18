@@ -1,7 +1,7 @@
 name: Betriebsprüfung
 on:
   schedule:
-    - cron: '3-59/10 * * * *' # nicht zur vollen Stunde, dann verzögert GitHub am stärksten
+    - cron: '4-59/10 * * * *' # nicht zur vollen Stunde, dann verzögert GitHub am stärksten
   workflow_dispatch:
 permissions: {}
 concurrency:
