@@ -1,0 +1,37 @@
+name: Betriebsprüfung
+on:
+  schedule:
+    - cron: '3-59/10 * * * *' # nicht zur vollen Stunde, dann verzögert GitHub am stärksten
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: betriebspruefung
+  cancel-in-progress: false
+jobs:
+  pruefen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write # nur Ordner protokoll/
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Prüfen
+        run: python3 -I pruefen.py
+      - name: Melden
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ERWAEHNEN: ${{ vars.ERWAEHNEN }}
+        run: bash melden.sh
+      - name: Protokoll ablegen (bei Wechsel sofort, sonst stündlich)
+        run: |
+          zuletzt=$(git log -1 --format=%ct -- protokoll)
+          alter=$(( $(date +%s) - ${zuletzt:-0} ))
+          if [ "$(cat wechsel.json)" != "[]" ] || [ "$alter" -ge 3300 ]; then
+            git config user.name betriebspruefung
+            git config user.email betriebspruefung@users.noreply.github.com
+            git add protokoll/stand.json protokoll/verlauf.jsonl
+            git commit -q -m "Protokoll"
+            git push -q
+          fi
