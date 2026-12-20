@@ -1,22 +1,22 @@
 {
  "version": 1,
- "geprueft": "2026-12-19T23:52:31Z",
+ "geprueft": "2026-12-20T03:21:20Z",
  "ziele": {
   "legesta.de": {
    "stand": "ok",
    "seiten": {
     "start": {
      "status": 200,
-     "ms": 1415,
+     "ms": 1098,
      "fehler": ""
     },
     "events": {
      "status": 200,
-     "ms": 1057,
+     "ms": 915,
      "fehler": ""
     }
    },
-   "zertifikat_tage": 68,
+   "zertifikat_tage": 67,
    "gruende": [],
    "hinweise": [],
    "seit": "2026-12-18T15:56:11Z"
