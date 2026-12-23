@@ -1,6 +1,6 @@
 # Betriebsprüfung
 
-Prüft alle 10 Minuten von außen, ob die Website erreichbar ist. GitHub kann geplante Läufe verspäten oder auslassen.
+Prüft alle 10 Minuten von außen, ob die Website erreichbar ist: Startseite, Terminübersicht und Anmeldeseite. Ein Zeitgeber von außen startet die Läufe, der eigene Zeitplan von GitHub ist nur Reserve und kann sich verspäten.
 
 - **Geprüft:** Status und Antwortzeit je Seite, Resttage des TLS-Zertifikats. Nur einfache GET-Abrufe mit einer Wiederholung nach 30 Sekunden.
 - **Ziele:** `ziele.json`
