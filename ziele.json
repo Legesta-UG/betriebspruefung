@@ -1,3 +1,1 @@
-[
- {"name": "legesta.de", "seiten": {"start": "https://legesta.de/", "events": "https://legesta.de/events/"}}
-]
+[{"name": "legesta.de", "seiten": {"start": "https://legesta.de/", "events": "https://legesta.de/events/", "anmeldung": "https://legesta.de/mitglieder/login/"}}]
