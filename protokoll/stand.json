@@ -1,23 +1,23 @@
 {
  "version": 1,
- "geprueft": "2026-12-26T08:17:26Z",
+ "geprueft": "2026-12-26T09:17:31Z",
  "ziele": {
   "legesta.de": {
    "stand": "ok",
    "seiten": {
     "start": {
      "status": 200,
-     "ms": 4637,
+     "ms": 2850,
      "fehler": ""
     },
     "events": {
      "status": 200,
-     "ms": 1187,
+     "ms": 1307,
      "fehler": ""
     },
     "anmeldung": {
      "status": 200,
-     "ms": 928,
+     "ms": 1119,
      "fehler": ""
     }
    },
