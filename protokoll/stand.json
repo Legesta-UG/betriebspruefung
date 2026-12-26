@@ -1,30 +1,32 @@
 {
  "version": 1,
- "geprueft": "2026-12-26T17:17:30Z",
+ "geprueft": "2026-12-26T18:17:25Z",
  "ziele": {
   "legesta.de": {
-   "stand": "ok",
+   "stand": "warnung",
    "seiten": {
     "start": {
      "status": 200,
-     "ms": 1476,
+     "ms": 2192,
      "fehler": ""
     },
     "events": {
      "status": 200,
-     "ms": 1300,
+     "ms": 2097,
      "fehler": ""
     },
     "anmeldung": {
      "status": 200,
-     "ms": 1087,
+     "ms": 5900,
      "fehler": ""
     }
    },
    "zertifikat_tage": 86,
    "gruende": [],
-   "hinweise": [],
-   "seit": "2026-12-18T15:56:11Z"
+   "hinweise": [
+    "anmeldung: 5900 ms"
+   ],
+   "seit": "2026-12-26T18:17:25Z"
   }
  }
 }
