@@ -135,3 +135,4 @@
 {"zeit": "2026-12-28T00:27:29Z", "ziel": "legesta.de", "stand": "ok", "ms": {"start": 3242, "events": 1325, "anmeldung": 1092}, "status": {"start": 200, "events": 200, "anmeldung": 200}, "zertifikat_tage": 85}
 {"zeit": "2026-12-28T01:27:25Z", "ziel": "legesta.de", "stand": "ok", "ms": {"start": 1007, "events": 1008, "anmeldung": 861}, "status": {"start": 200, "events": 200, "anmeldung": 200}, "zertifikat_tage": 85}
 {"zeit": "2026-12-28T02:27:25Z", "ziel": "legesta.de", "stand": "ok", "ms": {"start": 2512, "events": 989, "anmeldung": 856}, "status": {"start": 200, "events": 200, "anmeldung": 200}, "zertifikat_tage": 85}
+{"zeit": "2026-12-28T03:27:26Z", "ziel": "legesta.de", "stand": "ok", "ms": {"start": 936, "events": 896, "anmeldung": 798}, "status": {"start": 200, "events": 200, "anmeldung": 200}, "zertifikat_tage": 85}
